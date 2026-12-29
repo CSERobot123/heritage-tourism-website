@@ -241,7 +241,7 @@ const handleDelete = async (id) => {
               value={form.image}
               onChange={handleChange}
               required
-              placeholder="http://localhost:5000/images/lonar.jpg"
+              placeholder="https://heritage-tourism-website.onrender.com/images/lonar.jpg"
             />
           </label>
 

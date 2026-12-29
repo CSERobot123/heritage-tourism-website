@@ -12,7 +12,7 @@ function PlaceCard({ place }) {
   src={
     place.image?.startsWith("http")
       ? place.image
-      : `http://localhost:5000${place.image}`
+      : `https://heritage-tourism-website.onrender.com${place.image}`
   }
   alt={place.name}
   className="place-image"

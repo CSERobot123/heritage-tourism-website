@@ -1,7 +1,7 @@
 
 import axios from "axios";
 
-const API_URL = "http://localhost:5000/api/places";
+const API_URL = "https://heritage-tourism-website.onrender.com/api/places";
 
 const getAuthConfig = () => {
   const token = sessionStorage.getItem("adminToken");
