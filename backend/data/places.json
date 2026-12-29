@@ -1,0 +1,123 @@
+
+[
+  {
+    "name": "Ajanta Caves",
+    "district": "Chhatrapati Sambhajinagar",
+    "category": "Historical",
+    "description": "Ancient rock-cut Buddhist caves famous for murals, paintings and sculpture.",
+    "location": "Ajanta, Maharashtra, India",
+    "image": "/images/ajanta-caves.webp"
+  },
+  {
+    "name": "Ellora Caves",
+    "district": "Chhatrapati Sambhajinagar",
+    "category": "Historical",
+    "description": "A remarkable complex of rock-cut Buddhist, Hindu and Jain monuments, including the Kailasa Temple.",
+    "location": "Ellora, Maharashtra, India",
+    "image": "/images/ellora-caves.jpeg"
+  },
+  {
+    "name": "Raigad Fort",
+    "district": "Raigad",
+    "category": "Historical",
+    "description": "A hill fort associated with Chhatrapati Shivaji Maharaj.",
+    "location": "Raigad district, Maharashtra, India",
+    "image": "/images/raigad-fort.jpeg"
+  },
+  {
+    "name": "Shirdi Sai Baba Temple",
+    "district": "Ahilyanagar",
+    "category": "Religious",
+    "description": "A major pilgrimage destination associated with Sai Baba of Shirdi.",
+    "location": "Shirdi, Ahilyanagar district, Maharashtra, India",
+    "image": "/images/shirdi-temple.jpeg"
+  },
+  {
+    "name": "Tadoba-Andhari Tiger Reserve",
+    "district": "Chandrapur",
+    "category": "Wildlife",
+    "description": "A wildlife reserve known for its tiger habitat and forests.",
+    "location": "Chandrapur district, Maharashtra, India",
+    "image": "/images/tadoba.jpg"
+  },
+  {
+    "name": "Gateway of India",
+    "district": "Mumbai City",
+    "category": "Historical",
+    "description": "A landmark arch monument in Mumbai overlooking the Arabian Sea.",
+    "location": "Apollo Bunder, Mumbai, Maharashtra",
+    "image": "/images/gateway-of-india.jpeg"
+  },
+  {
+    "name": "Chhatrapati Shivaji Maharaj Terminus",
+    "district": "Mumbai City",
+    "category": "Historical",
+    "description": "A historic railway terminus known for Victorian Gothic architecture.",
+    "location": "Fort, Mumbai, Maharashtra",
+    "image": "/images/csmt.jpeg"
+  },
+  {
+    "name": "Elephanta Caves",
+    "district": "Mumbai Suburban",
+    "category": "Historical",
+    "description": "Rock-cut cave temples on Elephanta Island, known for historic sculptures.",
+    "location": "Elephanta Island, Mumbai Harbour, Maharashtra",
+    "image": "/images/elephanta-caves.jpeg"
+  },
+  {
+    "name": "Pratapgad Fort",
+    "district": "Satara",
+    "category": "Historical",
+    "description": "A hill fort associated with Chhatrapati Shivaji Maharaj.",
+    "location": "Near Mahabaleshwar, Satara, Maharashtra",
+    "image": "/images/pratapgad-fort.jpeg"
+  },
+  {
+    "name": "Shaniwar Wada",
+    "district": "Pune",
+    "category": "Historical",
+    "description": "A historic fortification associated with the Peshwas in Pune.",
+    "location": "Pune, Maharashtra",
+    "image": "/images/shaniwar-wada.jpg"
+  },
+  {
+    "name": "Aga Khan Palace",
+    "district": "Pune",
+    "category": "Historical",
+    "description": "A landmark palace associated with India's freedom movement.",
+    "location": "Kalyani Nagar, Pune, Maharashtra",
+    "image": "/images/aga-khan-palace.jpg"
+  },
+  {
+    "name": "Bibi Ka Maqbara",
+    "district": "Chhatrapati Sambhajinagar",
+    "category": "Historical",
+    "description": "A Mughal-era mausoleum known for its domes and gardens.",
+    "location": "Chhatrapati Sambhajinagar, Maharashtra",
+    "image": "/images/bibi-ka-maqbara.jpg"
+  },
+  {
+    "name": "Kaas Plateau",
+    "district": "Satara",
+    "category": "Natural",
+    "description": "A biodiversity-rich plateau known for seasonal wildflowers.",
+    "location": "Satara district, Maharashtra",
+    "image": "/images/kaas-plateau.jpg"
+  },
+  {
+    "name": "Matheran",
+    "district": "Raigad",
+    "category": "Natural",
+    "description": "A hill station known for forest trails and scenic viewpoints.",
+    "location": "Matheran, Maharashtra",
+    "image": "/images/matheran.jpg"
+  },
+  {
+    "name": "Siddhivinayak Temple",
+    "district": "Mumbai City",
+    "category": "Religious",
+    "description": "A well-known Hindu temple dedicated to Lord Ganesha.",
+    "location": "Prabhadevi, Mumbai, Maharashtra",
+    "image": "/images/siddhivinayak-temple.jpg"
+  }
+]
